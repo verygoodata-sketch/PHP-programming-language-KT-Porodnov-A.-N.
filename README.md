@@ -17,50 +17,51 @@
 │   ├── Тема-Создание_CAPTCHA_на_PHP.md
 │   └── noise.jpg
 │
-├── Реализация простого книжного интернет-магазина/eshop
-│   │
-│   ├── app/
-│   │   ├── admin/
-│   │   │   ├── add_item_to_catalog.php
-│   │   │   ├── admin.php
-│   │   │   ├── create_user.php
-│   │   │   ├── logout.php
-│   │   │   ├── orders.php
-│   │   │   ├── save_first_admin.php
-│   │   │   ├── save_item_to_catalog.php
-│   │   │   ├── save_user.php
-│   │   │   └── setup_admin.php
-│   │   │
-│   │   ├── __footer.php
-│   │   ├── __header.php
-│   │   ├── __router.php
-│   │   ├── 404.php
-│   │   ├── add_item_to_basket.php
-│   │   ├── basket.php
-│   │   ├── catalog.php
-│   │   ├── create_order.php
-│   │   ├── enter.php
-│   │   ├── login.php
-│   │   ├── remove_item_from_basket.php
-│   │   └── save_order.php
-│   │
-│   ├── core/
-│   │   ├── Basket.class.php
-│   │   ├── Book.class.php
-│   │   ├── Eshop.class.php
-│   │   ├── eshop.sql
-│   │   ├── init.php
-│   │   ├── Order.class.php
-│   │   └── User.class.php
-│   │
-│   ├── css/
-│   │   └── style.css
-│   │
-│   ├── фото/
-│   │   └── 9 png файлов
-│   │
-│   ├── index.php
-│   └── ОТЧЁТ_ПО_ПРАКТИЧЕСКОЙ_РАБОТЕ.md
+├── Реализация простого книжного интернет-магазина/
+│   └── eshop/
+│       │
+│       ├── app/
+│       │   ├── admin/
+│       │   │   ├── add_item_to_catalog.php
+│       │   │   ├── admin.php
+│       │   │   ├── create_user.php
+│       │   │   ├── logout.php
+│       │   │   ├── orders.php
+│       │   │   ├── save_first_admin.php
+│       │   │   ├── save_item_to_catalog.php
+│       │   │   ├── save_user.php
+│       │   │   └── setup_admin.php
+│       │   │
+│       │   ├── __footer.php
+│       │   ├── __header.php
+│       │   ├── __router.php
+│       │   ├── 404.php
+│       │   ├── add_item_to_basket.php
+│       │   ├── basket.php
+│       │   ├── catalog.php
+│       │   ├── create_order.php
+│       │   ├── enter.php
+│       │   ├── login.php
+│       │   ├── remove_item_from_basket.php
+│       │   └── save_order.php
+│       │
+│       ├── core/
+│       │   ├── Basket.class.php
+│       │   ├── Book.class.php
+│       │   ├── Eshop.class.php
+│       │   ├── eshop.sql
+│       │   ├── init.php
+│       │   ├── Order.class.php
+│       │   └── User.class.php
+│       │
+│       ├── css/
+│       │   └── style.css
+│       │
+│       ├── фото/
+│       │   └── 9 png файлов
+│       │
+│       ├── index.php
+│       └── ОТЧЁТ_ПО_ПРАКТИЧЕСКОЙ_РАБОТЕ.md
 │
 └── README.md
 ```
